@@ -1,0 +1,62 @@
+Capítulo 1: Awesome song and introduction
+0:011 segundoO Furacão Florence veio bem na hora... .. em que eu estava trabalhando no StatQuest ... Nuvens negras cobriram o céu ...
+0:1111 segundosmas isto não parou o StatQuest ... StatQuest!!! StatQuest!!!
+0:1717 segundosOlá, eu me chamo Josh Starmer, e seja bem vindo ao StatQuest. Hoje iremos falar sobre alguns fundamentos de Aprendizagem de Máquina. Viés e Variância.
+0:2626 segundosE eles serão explicados de maneira simples.
+Capítulo 2: The data and the "true" model
+0:2929 segundosSuponha que nós medimos o peso e a altura de um grupo de ratos e esboçamos os dados em um gráfico...
+0:3535 segundosRatos magros tem a tendência a serem baixos e os mais pesados tendem a serem mais altos.
+0:4242 segundosmas após um certo nível de peso, eles não crescem mais, apenas se tornam mais obesos.
+0:4848 segundosDados esses dados, gostaríamos de predizer a altura de um rato dado seu peso.
+0:5353 segundosPor exemplo: se você me dissesse que seu rato pesasse este tanto, então iríamos predizer que ele é alto com este valor.
+1:011 minuto e 1 segundoNuma situação ideal, iríamos saber a fórmula matemática exata que descreve a relação entre peso e altura.
+1:091 minuto e 9 segundosMas, neste caso, não a conhecemos então iremos usar dois métodos de aprendizagem de máquina para fazer uma aproximação dessa relação.
+1:171 minuto e 17 segundosAinda assim, eu vou deixar a relação "verdadeira" descrita na figura para se ter uma referência.
+Capítulo 3: Splitting the data into training and testing sets
+1:231 minuto e 23 segundosA primeira coisa que iremos fazer, é dividir os dados em dois conjuntos. Um para o treinamento do algoritmos de aprendizagem de máquina e outro para o teste deles.
+1:311 minuto e 31 segundosOs pontos azuis são o conjunto de treino e os pontos verdes representam o conjunto de teste.
+1:371 minuto e 37 segundosAqui temos apenas o conjunto de treinamento: O primeiro algoritmo de aprendizagem de máquina que iremos usar é a Regressão Linear (também conhecida como Mínimos Quadrados).
+Capítulo 4: Least Regression fit to the training data
+1:481 minuto e 48 segundosA Regressão Linear faz o ajuste de uma linha reta ao conjunto de treinamento.
+1:531 minuto e 53 segundosNote que linha reta não possui a flexibilidade necessária para replicar fielmente o arco na relação "verdadeira".
+2:012 minutos e 1 segundoNão importa o quanto tentemos ajustar a linha, ela nunca irá encurvar-se.
+2:072 minutos e 7 segundosPortanto, a linha reta nunca irá representar bem a relação verdadeira entre peso e altura não importando o quão bem ajustemos ela ao conjunto de treinamento.
+Capítulo 5: Definition of Bias
+2:162 minutos e 16 segundosA incapacidade de um algoritmo de aprendizagem de máquina como a Regressão Linear, de conseguir representar a relação verdadeira é chamada de Viés (Bias)
+2:242 minutos e 24 segundosComo a linha reta não pode ser curvada como a relação "verdadeira", dizemos que ela possui uma quantidade relativamente alta de viés.
+Capítulo 6: Squiggly Line fit to the training data
+2:332 minutos e 33 segundosOutro método de aprendizagem de máquina poderia ajustar uma linha sinuosa ao conjunto de treinamento...
+2:382 minutos e 38 segundosA linha sinuosa é bastante flexível, e segue o conjunto de treinamento ao longo do arco da relação verdadeira.
+2:452 minutos e 45 segundosComo a linha sinuosa consegue seguir o arco da relação verdadeira entre peso e altura, dizemos que ela possui pouco viés.
+2:532 minutos e 53 segundosPodemos comparar o quão bem a Linha Reta e a Linha Sinuosa se ajustam aos dados de treinamento, calculando a soma dos quadrados.
+3:013 minutos e 1 segundoEm outras palavras, medimos todas as distâncias das linhas de ajuste aos dados, elevamos ao quadrado e somamos todas elas. Psst!
+3:103 minutos e 10 segundosEles são elevados ao quadrado, assim as distâncias "negativas" não anulam o efeito das positivas.
+3:163 minutos e 16 segundosNote que a linha sinuosa se ajusta tão bem aos dados, que as distâncias entre ela e os dados são todas zero.
+3:253 minutos e 25 segundosNa disputa de ver se a linha reta se ajusta aos dados do conjunto de treinamento melhor do que a linha sinuosa, a linha sinuosa vence!
+3:343 minutos e 34 segundosMas lembre-se: até agora só calculamos a Soma dos Quadrados sobre o conjunto de treinamento. Ainda temos o conjunto de teste!
+Capítulo 7: Model performance with the testing dataset
+3:433 minutos e 43 segundosAgora calculemos a Soma dos Quadrados sobre o conjunto de teste.
+3:483 minutos e 48 segundosNa disputa de ver se a linha reta se ajusta ao conjunto de teste melhor do que a linha sinuosa, A linha reta vence!
+3:573 minutos e 57 segundosApesar de a linha sinuosa realizar um ótimo trabalho ao tentar se ajustar ao conjunto de treinamento, ela fez um trabalho terrível ao tentar se ajustar ao conjunto de teste.
+Capítulo 8: Definition of Variance
+4:064 minutos e 6 segundosEm termos de Aprendizado de Máquina, a diferença de ajustes entre conjuntos de dados é chamada Variância.
+4:134 minutos e 13 segundosA linha sinuosa possui um baixo viés, pois é bastante flexível e consegue se ajustar bem à curva da relação "verdadeira" entre peso e altura.
+4:214 minutos e 21 segundosMas a linha sinuosa possui alta variabilidade, pois ela resulta em uma alta diferença de Soma de Quadrados para conjuntos de dados diferentes.
+4:304 minutos e 30 segundosEm outras palavras, é difícil de dizer o quanto a linha sinuosa iria dar certo com outros conjuntos de dados.
+4:364 minutos e 36 segundosEla pode dar certo algumas vezes, mas em outras ela pode funcionar terrivelmente mal.
+4:414 minutos e 41 segundosPor outro lado, a linha reta possui um viés relativamente alto, pois ela não é capaz de representar bem a curva da relação entre peso e altura.
+4:504 minutos e 50 segundosMas a linha reta possui uma variância relativamente baixa, porque a Soma dos Quadrados resulta em valores similares para conjuntos de dados diferentes.
+4:594 minutos e 59 segundosEm outras palavras, a linha reta poderá nos dar apenas BOAS predições, mas não predições ÓTIMAS, mas ainda assim elas seriam consistentemente boas predições.
+5:085 minutos e 8 segundosBAM!!! Ah, não!
+Capítulo 9: Definition of Overfit
+5:115 minutos e 11 segundos[Alerta de terminologia]
+5:135 minutos e 13 segundosComo a linha sinuosa se ajusta muito bem ao conjunto de treinamento, mas não ao conjunto de teste, dizemos que a linha sinuosa está superajustada (overfitted)
+5:225 minutos e 22 segundosEm Aprendizagem de Máquina, o algoritmo ideal possui baixo viés e consegue adequadamente representar a relação verdadeira...
+5:305 minutos e 30 segundos... E possui baixa variabilidade, por produzir predições consistentes sobre diferentes conjuntos de dados.
+5:375 minutos e 37 segundosIsso pode ser feito ao encontrar o equilíbrio ideal entre um modelo simples, e um modelo complexo. Ah, não! Outro [Alerta de Terminologia]!
+5:475 minutos e 47 segundosTrês métodos bastante comuns para se tentar encontrar um equilíbrio ideal entre um modelo simples e modelos complicados são
+5:545 minutos e 54 segundosa Regularização, o "Boosting" e o "Bagging" O StatQuests sobre Florestas Aleatórias mostra um exemplo do "bagging" em ação!
+6:036 minutos e 3 segundosE iremos falar sobre Regularização e "Boosting" em StatQuests futuros! Duplo BAM!!!
+6:116 minutos e 11 segundosViva! Chegamos ao fim de mais um StatQuest incrível.
+6:156 minutos e 15 segundosse você gostou desse StatQuest, e quer ver mais, por favor, se inscreva. E se você desejar apoiar o StatQuest, bem, por favor considere comprar uma ou duas das minhas músicas originais.
+6:256 minutos e 25 segundosMuito bem, até a próxima! Quest On!!!
